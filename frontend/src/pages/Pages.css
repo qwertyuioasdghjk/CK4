@@ -1,0 +1,211 @@
+.dashboard,
+.market,
+.portfolio,
+.admin {
+  padding: 20px 0;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card h2,
+.card h3 {
+  color: #333;
+  margin-top: 0;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.stat-item {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+  border-radius: 8px;
+  color: white;
+}
+
+.stat-item label {
+  display: block;
+  font-size: 12px;
+  opacity: 0.9;
+  margin-bottom: 8px;
+}
+
+.stat-item p {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.balance {
+  color: #27ae60 !important;
+  font-weight: 700;
+}
+
+.crypto-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.crypto-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.crypto-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.crypto-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.crypto-symbol {
+  font-size: 20px;
+  font-weight: 700;
+  color: #667eea;
+}
+
+.crypto-name {
+  font-size: 12px;
+  color: #999;
+}
+
+.crypto-price {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.crypto-change {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.crypto-change.positive {
+  color: #27ae60;
+}
+
+.crypto-change.negative {
+  color: #e74c3c;
+}
+
+.trade-form {
+  display: grid;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.trade-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.trade-form input {
+  width: 100%;
+}
+
+.trade-form button {
+  width: 100%;
+  padding: 10px;
+}
+
+.trade-form button.buy {
+  background: #27ae60;
+}
+
+.trade-form button.buy:hover {
+  background: #229954;
+}
+
+.trade-form button.sell {
+  background: #e74c3c;
+}
+
+.trade-form button.sell:hover {
+  background: #c0392b;
+}
+
+.positive {
+  color: #27ae60;
+}
+
+.negative {
+  color: #e74c3c;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #333;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+.admin-section {
+  margin-bottom: 30px;
+}
+
+.admin-section h3 {
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 10px;
+}
+
+.message {
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+.message.success {
+  background: #d5f4e6;
+  color: #27ae60;
+  border: 1px solid #27ae60;
+}
+
+.message.error {
+  background: #fadbd8;
+  color: #e74c3c;
+  border: 1px solid #e74c3c;
+}
